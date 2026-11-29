@@ -53,15 +53,11 @@ This tool converts **Static → Dynamic** by injecting a transaction amount (and
 
 ### Web App
 
-> **[Live Demo](https://qris-dinamis-ten.vercel.app)**
+> **[Live Demo](https://www.netcut.my.id/)**
 
 ### CLI
 
 ```
-╔══════════════════════════════════════════════╗
-║   QRIS Static → Dynamic Converter v2.0       ║
-║   By: Gidhan                                 ║
-╚══════════════════════════════════════════════╝
 
 [?] Input QRIS string: 00020101021126570011ID.DANA.WWW...
 [✓] QRIS Parsed:
@@ -250,8 +246,8 @@ Dynamic QRIS
 | `56` | Fixed Fee | `1000` |
 | `57` | Percentage Fee | `2.5` |
 | `58` | Country Code | `ID` |
-| `59` | Merchant Name | `Warung Sayur Bu Sugeng` |
-| `60` | Merchant City | `Kab. Demak` |
+| `59` | Merchant Name | `APK PREM` |
+| `60` | Merchant City | `Kab. Tulang Bawang` |
 | `63` | CRC16 Checksum | `58C7` |
 
 ## Tech Stack
