@@ -59,10 +59,10 @@ This tool converts **Static → Dynamic** by injecting a transaction amount (and
 
 ```
 
-[?] Input QRIS string: 00020101021126570011ID.DANA.WWW...
+[?] Input QRIS string: 00020101021126570011ID.JEK-GO.WWW...
 [✓] QRIS Parsed:
-    Merchant : Warung Sayur
-    City     : Kab. Demak
+    Merchant : APK Premium
+    City     : Kab. Tulang Bawang
     Method   : static
     Currency : IDR
 
@@ -73,7 +73,7 @@ This tool converts **Static → Dynamic** by injecting a transaction amount (and
 ║   Result                                     ║
 ╚══════════════════════════════════════════════╝
 
-00020101021226570011ID.DANA.WWW...6304XXXX
+00020101021226570011ID.JEK-GO.WWW...6304XXXX
 ```
 
 ## Getting Started
@@ -133,10 +133,10 @@ Parse a QRIS string into a structured object.
 ```typescript
 import { parseQRIS } from "./src/core";
 
-const data = parseQRIS("00020101021126570011ID.DANA.WWW...");
+const data = parseQRIS("00020101021126570011ID.JEK-GO.WWW...");
 
-console.log(data.merchantName);  // "Warung Sayur"
-console.log(data.merchantCity);  // "Kab. Demak"
+console.log(data.merchantName);  // "APK Premium"
+console.log(data.merchantCity);  // "Kab. Tulang Bawang"
 console.log(data.method);        // "static"
 console.log(data.currency);      // "360"
 ```
@@ -246,7 +246,7 @@ Dynamic QRIS
 | `56` | Fixed Fee | `1000` |
 | `57` | Percentage Fee | `2.5` |
 | `58` | Country Code | `ID` |
-| `59` | Merchant Name | `APK PREM` |
+| `59` | Merchant Name | `APK Premium` |
 | `60` | Merchant City | `Kab. Tulang Bawang` |
 | `63` | CRC16 Checksum | `58C7` |
 
